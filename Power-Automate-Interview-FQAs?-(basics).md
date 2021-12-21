@@ -35,6 +35,8 @@ No, and it is very easy to become confused about this. PowerApps is the new form
 Delegation is a principle that suggests that most of the processing of data should be delegated to the data source rather than processing it locally on the app.
 
 
+ADDITIONAL INFO/USEFUL https://docs.microsoft.com/en-us/power-automate/frequently-asked-questions
+
 
 
 
